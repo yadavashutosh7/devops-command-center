@@ -1,0 +1,21 @@
+body {
+    background: #0f172a;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+    padding: 30px;
+}
+
+input {
+    padding: 12px;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #1e293b;
+    margin: 10px auto;
+    width: 300px;
+    padding: 20px;
+    border-radius: 8px;
+}
